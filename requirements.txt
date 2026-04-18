@@ -1,0 +1,6 @@
+flask
+pypdf
+pillow
+reportlab
+pdf2image
+pdfplumber
